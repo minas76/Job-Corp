@@ -1,0 +1,48 @@
+---
+title: "Onboarding"
+---
+{% extends "_includes/layout.njk" %}
+
+{% block content %}
+  <h2>Student Onboarding</h2>
+  <p>Complete this form to join the Job Club pipeline. We'll detect missing assets and create a personalized checklist.</p>
+
+  <form id="onboard-form" action="#" method="post" data-webhook-url="__ONBOARD_WEBHOOK_URL__">
+    <label>
+      Full name
+      <input name="name" required />
+    </label>
+    <label>
+      NJIT Email
+      <input name="email" type="email" required />
+    </label>
+    <label>
+      LinkedIn profile
+      <input name="linkedin" placeholder="https://..." />
+    </label>
+    <label>
+      GitHub profile
+      <input name="github" placeholder="https://..." />
+    </label>
+    <label>
+      Portfolio URL
+      <input name="portfolio" placeholder="https://..." />
+    </label>
+    <label>
+      Preferred meeting time (Calendly link)
+      <input name="calendly" placeholder="https://..." />
+    </label>
+    <button type="submit">Submit</button>
+  </form>
+
+  <div id="onboard-result" aria-live="polite"></div>
+
+  <section>
+    <h3>What happens next?</h3>
+    <ul>
+      <li>We create a `memberProfile` in Sanity CMS.</li>
+      <li>If assets are missing we'll generate a personalized checklist.</li>
+      <li>We add you to the CRM and post a Discord intro via automation.</li>
+    </ul>
+  </section>
+{% endblock %}

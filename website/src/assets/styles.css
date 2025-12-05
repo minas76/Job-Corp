@@ -1,0 +1,21 @@
+:root{
+  --brand:#002855;
+  --accent:#ff7a59;
+  --text:#111;
+  --muted:#666;
+}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.45;color:var(--text);margin:0}
+.container{max-width:900px;margin:0 auto;padding:1rem}
+.site-header{background:var(--brand);color:#fff;padding:.75rem 0}
+.brand{margin:0;font-size:1.25rem}
+nav a{color:#fff;margin-left:1rem;text-decoration:none}
+h2{color:var(--brand)}
+label{display:block;margin:.5rem 0}
+input{width:100%;padding:.5rem;border:1px solid #ddd;border-radius:4px}
+button{background:var(--accent);color:white;border:none;padding:.6rem 1rem;border-radius:6px;cursor:pointer}
+.cta{background:var(--accent);color:#fff;padding:.4rem .8rem;border-radius:6px}
+.site-footer{font-size:.85rem;color:var(--muted);padding:1rem 0}
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #eee;padding:1rem;display:flex;justify-content:center;gap:1rem}
+
+/* keep CSS small for bundle size requirements */

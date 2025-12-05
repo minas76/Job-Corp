@@ -1,0 +1,25 @@
+{
+  "name": "njit-job-club-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Official NJIT Job Club — AI career accelerator prototype site (Eleventy)",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "lint": "eslint . --ext .js,.ts,.njk || true",
+    "test:playwright": "npx playwright test",
+    "format": "prettier --write .",
+    "check:eleventy": "npx @11ty/eleventy --version"
+  },
+  "dependencies": {
+    "@sanity/client": "^4.0.0",
+    "dotenv": "^16.0.0",
+    "eleventy": "^2.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "eslint": "^8.0.0",
+    "prettier": "^2.0.0",
+    "lighthouse-ci": "^0.7.0"
+  }
+}
